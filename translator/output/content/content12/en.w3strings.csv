@@ -1,0 +1,873 @@
+;meta[language=en]
+; id      |key(hex)|key(str)| text
+    170811|72cb8ee5||Drowner
+    581146|00000000||Aaaaaa!
+    581147|00000000||Ampun!
+   1061012|00000000||Lepaskan ikatan ini! Cepat!
+    581145|00000000||Tolong!
+    581222|00000000||Terima kasih…
+    584339|00000000||Luka-lukamu perlu diperiksa?
+    581225|00000000||Aku bisa mengurusnya sekarang.
+    584342|00000000||Para pemburu bisa saja kembali…
+    584344|00000000||Aku takkan menunggu mereka.
+    584346|00000000||Terima kasih.
+    584348|00000000||Aku bisa menggunakannya.
+    584658|00000000||Mundur? Kita belum kalah perang.
+    584660|00000000||Tenang.
+    584662|00000000||Seluruh wilayah Utara ada di tangan kita. Apa yang terjadi?
+    584712|00000000||Diam, atau mereka akan menuduhmu melakukan hasutan.
+    580688|00000000||Orang-orang Redania akan segera tiba.
+    577580|00000000||Keputusan harus diambil sekarang. Jika kaisar menolak, orang lain harus melakukannya.
+    577582|00000000||Beraninya kau?!
+    577589|00000000||Yang Mulia akan menjadi mayat dingin jika anak buahku tidak menghentikan pembunuh itu tadi malam.
+    577591|00000000||Dan kau percaya itu memberimu hak untuk menjadi arogan?
+    577593|00000000||Apa yang kuyakini adalah upaya lain akan segera terjadi, dan aku tidak yakin kita akan mampu menghentikannya.
+    577597|00000000||Bagaimana dengan hierarki Novigrad?
+    577599|00000000||Bagaimana dengannya?
+    577613|00000000||Akankah dia mendapatkan istirahat yang telah pantas didapatkannya atau langsung dikirim ke Darn Ruach?
+    577615|00000000||Di usianya saat ini, perjalanan akan menjadi tindakan yang tidak bijaksana. Dan mahal.
+    577617|00000000||Baiklah.
+   1068673|00000000||Baiklah. Mari kita mulai.
+    578175|00000000||Siapa yang mengajarimu itu?
+    553330|00000000||Vesemir. Dahulu kala.
+    562382|00000000||Berapa lama?
+    553331|00000000||Benar sekali. Dulu sekali, saat aku ingin memanggil diriku Geralt, Roger Eric du Haute-Bellegarcie.
+    572394|00000000||Apa? Hahahah.
+    578177|00000000||Akan kuceritakan padamu nanti malam.
+   1068675|00000000||Dan bagaimana dengan saat kau mematahkan kakimu, setelah bertaruh bahwa kau akan melompat dari atap Kaer Morhen dan mendarat di punggung kuda?
+   1068677|00000000||Hm, bagaimana kau bisa tahu tentang itu?
+   1068679|00000000||Eskel yang memberitahuku. Tapi aku ingin mendengarnya darimu. Aku yakin kau punya penjelasan yang rasional.
+    584083|00000000||Jejak baru… Medalion bergetar. Mungkin aku harus mencoba…
+    172329|52a3f146||Petani
+    577437|00000000||Dia menderita…
+    577438|00000000||Seekor induk serigala tua…
+    578820|00000000||Masih bertempur.
+    578821|00000000||Tahu dia akan mati.
+   1030982|d9a6387b||Prajurit Temeria
+   1051892|00000000||Jejak kaki. Seorang dwarf…
+    579138|00000000||Seseorang menungguku.
+    579129|00000000||Seseorang menungguku.
+    579130|00000000||Triss Merigold? Jangan khawatir - aku tidak berniat menyuruhnya dikejar.
+    579126|00000000||Yennefer membutuhkanku. Aku tidak bisa meninggalkannya.
+    579127|00000000||Good. I'm ready. Provide the text for translation.
+    579897|00000000||Bukan urusanmu.
+    579901|00000000||Itu bukan urusanmu. Tidak lagi.
+    580118|00000000||Hmmm.
+    579142|00000000||Kau bukanlah ayah yang baik…
+    579144|00000000||Kau bukanlah ayah yang baik. Ciri menganggapmu sebagai ancaman.
+    580462|00000000||Bahkan jika dia memintaku untuk mengatakan sesuatu padamu, aku ragu kau akan suka mendengar kata-kata itu.
+    579145|00000000||Baik.
+    579143|00000000||Aku tidak sedang membicarakanmu.
+    579148|00000000||Kita tidak membicarakan tentangmu.
+    580471|00000000||Baiklah.
+    579135|00000000||Jika tidak ada lagi…
+    577341|00000000||Memang ada. Tapi kau boleh pergi.
+    579136|00000000||Witcher. Aku tak ingin melihatmu lagi. Untuk selamanya.
+    579146|00000000||Dia menyesal tidak mendapatkan kesempatan untuk mengucapkan selamat tinggal.
+    579147|00000000||Apa dia benar-benar memberitahumu ini?
+    580421|00000000||Tidak perlu. Dia ingin berdamai, aku tahu itu.
+    579141|00000000||Menyesal tidak bisa mengucapkan selamat tinggal.
+    579140|00000000||Apakah Cirilla mengatakan… Apakah dia memintamu untuk menyampaikan sesuatu?
+    579123|00000000||Ada banyak pekerjaan untuk para Witcher setelah perang. Aku akan pergi ke timur, mungkin utara…
+    579137|00000000||Ada pekerjaan pascaperang untuk dilakukan.
+    576114|00000000||Di mana mayatnya?
+    576122|00000000||Aku ragu itu akan pernah ditemukan.
+    577275|00000000||Siapa lagi yang tahu?
+    577277|00000000||Avallac'h, Sage elf… Tapi aku ragu kau akan menemukannya juga.
+    579115|00000000||Dan Yennefer?
+    576167|00000000||Dia telah memutuskan untuk menetap di Utara. Asalkan kau tidak keberatan.
+    579116|00000000||Tidak. Kau sendiri?
+    573735|00000000||Bicaralah.
+    575807|00000000||Ciri telah mati.
+    575833|00000000||Bagaimana itu terjadi?
+    576006|00000000||Embun Putih… Kau tahu tentang ramalannya? Ciri mencoba menghentikannya. Dia berhasil, tetapi harus membayarnya dengan harga tertinggi.
+   1058925|00000000||Cukup.
+    582651|00000000||Para kurcaci bersembunyi di semak-semak.
+    582644|00000000||Para kurcaci - keluarkan semuanya.
+    583360|00000000||Kurcaci?
+    583362|00000000||Aku tak punya waktu untuk permainanmu. Komandan akan mendapatkan kembali cawannya yang dicuri.
+    583364|00000000||Pencuri itu - di mana mereka? Beritahu aku, atau aku akan...
+    582653|00000000||Tak ada dwarf di sini.
+    582638|00000000||Tidak ada dwarf di sini.
+    582645|00000000||Di mana para dwarf?
+    583424|00000000||Kurcaci?
+    583425|00000000||Jangan mempermainkanku, Witcher. Mereka pencuri, mereka mencuri cawan emas milik Lord Dagborg.
+    583437|00000000||Dagborg? Siapa itu?
+    583438|00000000||Gubernur baru tanah ini.
+    583442|00000000||Piala itu harus ditemukan. Beritahu kami apa yang kau tahu, atau kau memaksa kami untuk mendapatkannya secara paksa.
+    582654|00000000||Sudah kuduga! Api Abadi memberkatimu. Habisi mereka!
+    583472|00000000||Tak bisa dipercaya! Bajingan Witcher sialan!
+    582656|00000000||Terima kasih, Witcher. Tangkap mereka!
+    582655|00000000||Terima kasih, Witcher. Tangkap mereka!
+    582641|00000000||Para kurcaci ada di semak-semak.
+    583340|00000000||Apakah itu ancaman?
+    583336|00000000||Kau mengancamku?
+    583366|00000000||Witcher itu tidak mau bekerja sama. Tangkap dia.
+    583358|00000000||Kau mengancamku?
+    583445|00000000||Aku lihat kau tidak akan menanggapi kesopanan.
+    583447|00000000||Tangkap dia!
+    583348|00000000||Aku tidak suka nada bicaramu, mutan. Apa kau ingin aku memaksamu untuk menghormati mereka yang mengabdi pada Api Abadi?
+    583350|00000000||Tembak saja.
+    583439|00000000||Kau mengancamku?
+    582642|00000000||Tidak ada dwarf di sini.
+    582661|00000000||Anda bersikeras ini perkemahan Anda? Lima cangkir, lima pelana? Semua milik Anda?
+    583410|00000000||Sudah lama aku melacak para dwarf ini. Sekitar dua hari di depanku sekarang. Mereka meninggalkan perkemahan ini dengan tergesa-gesa, pasti ada sesuatu yang menakutkan mereka.
+    583413|00000000||Kenapa kau mengikuti mereka?
+    583415|00000000||Mereka mencuri dariku.
+    583417|00000000||Bajingan kecil yang pintar untuk mencuri dari seorang witcher…
+    583419|00000000||Kita harus pergi. Jika kau menangkap mereka... sudahlah. Kita berbaris besok.
+    582662|00000000||Kau mau bilang ini perkemahanmu? Lima cangkir bir, lima pelana - semuanya milikmu?
+    583450|00000000||Sudah lama aku mengikuti para dwarf ini. Sekarang sekitar dua hari di depanku. Mereka meninggalkan perkemahan ini dengan tergesa-gesa, pasti ada sesuatu yang menakutkan mereka.
+    583452|00000000||Kenapa kau membuntuti mereka?
+    583454|00000000||Mencuri dariku juga.
+    583456|00000000||Mencuri dari seorang witcher… para cebol licik.
+    583458|00000000||Kita lanjutkan. Tangkap mereka sekarang.
+    583421|00000000||Maksudmu ini perkemahanmu? Lima cangkir bir, lima pelana - semuanya milikmu?
+    582660|00000000||Sudah lama aku menguntit para kurcaci ini. Sekarang mereka sekitar dua hari di depanku. Mereka meninggalkan perkemahan ini dengan tergesa-gesa, pasti ada sesuatu yang menakutkan mereka.
+    583344|00000000||Hm…
+    583346|00000000||Mungkin mereka mendengar tentang kemarahan Pendeta Michelis.
+    583407|00000000||Ayo pergi. Dan kau, mutan - lebih baik jangan menghalangi jalan kami.
+    582640|00000000||Tidak ada dwarf di sini.
+    582639|00000000||Para kurcaci ada di semak-semak.
+    582637|00000000||Para kurcaci ada di semak-semak.
+    583321|00000000||Pendeta Michelis? Siapa itu?
+    583323|00000000||Siapakah Pendeta Michelis ini?
+    583325|00000000||Seorang pengkhotbah keliling, seorang suci yang ditunjuk oleh hierarki itu sendiri. Dia telah menyucikan ribuan jiwa.
+    583327|00000000||Maksudmu, "membersihkan"... yaitu dengan api penyucian di tiang pancang?
+    583329|00000000||Mheh. Apa kau tahu cara lain?
+    582643|00000000||Para kurcaci - di mana mereka?
+    583297|00000000||Kurcaci?
+    583299|00000000||Jangan pura-pura tidak tahu. Kami sudah mengejar mereka sejak kemarin, setelah mereka mencuri cawan emas Pendeta Michelis.
+    583300|00000000||Siapa pun yang membantu penjahat akan dikenakan hukuman oleh Tribunal Suci Api Abadi.
+    170734|00017dcc||Anak kecil
+   1061202|7baad1c6||Prajurit Temeria
+    583647|00000000||Pedang perak seorang Witcher…
+    583648|00000000||Menyukainya?
+    583649|00000000||Sungguh indah. Bolehkah aku menyentuhnya?
+    583650|00000000||Bukan di sini. Kau akan mendapatkan kesempatan yang sangat luas secepatnya, Witcher.
+    583651|00000000||Apa isi prasasti ini?
+    583652|00000000||Moto lama para Witcher. Dulu aku juga punya pedang seperti ini. Tapi yang ini lebih baik… jauh lebih baik.
+   1077577|00000000||Baiklah, mari kita coba.
+    583641|00000000||Pedang seorang Witcher… Swallow.
+    583642|00000000||Oooooo.
+    583643|00000000||Cantik. Bolehkah aku?
+    583644|00000000||Bukan di sini. Kau akan punya banyak kesempatan segera, Witcher.
+    575132|00000000||Ya, selesai.
+    575133|00000000||Oke.
+    576809|00000000||Apakah dia percaya padamu?
+    576811|00000000||Aku tidak tahu.
+    576799|00000000||Untuk cockatrice itu. Dan kami punya kontrak baru. Bayarannya tak seberapa, tapi menurutku sepadan dengan jerih payahnya.
+    576801|00000000||Kau sibuk sekali.
+    583639|00000000||Ini milikmu.
+    579151|00000000||Triss menunggu di Ellander.
+    579152|00000000||Kita bisa menemuinya dalam dua hari jika kita bergegas.
+    579149|00000000||Yen menunggu di Ellander.
+    579150|00000000||Kita bisa bertemu dengannya dalam dua hari jika kita bergegas.
+   1077618|00000000||Jejak menanti. Ayo.
+    579054|00000000||Jadi dia memfitnah para pelayan Api Abadi dan yang mulia, begitu?
+    579055|00000000||Betul sekali!
+    574781|00000000||Ipar laki-lakiku menyembunyikan mata-mata Kekaisaran Nilfgaard.
+    582006|00000000||Hmmm…
+    582008|00000000||Jangan bilang adikku kalau aku yang memberitahumu, ya?
+    582010|00000000||Saudari jelas terlibat. Kita akan membawanya juga.
+    582015|00000000||Kami harus mengonfirmasi tuduhanmu.
+    582025|00000000||Aye, yep, aye.
+    582027|00000000||Kami tahu rumah yang mana. Kau boleh pergi.
+    582029|00000000||Hm, dari yang kudengar… ada hadiah untuk informasi… sejumlah koin…
+    582031|00000000||Kau salah dengar. Yang dibicarakan adalah pajak baru.
+    574783|00000000||Aku tahu apa yang kulihat. Dia menghabiskan seluruh musim dingin berfoya-foya dengan para anggota Kekaisaran Nilfgaard itu.
+    582046|00000000||Ciril juga melihatnya. Ayo, beritahu mereka, Ciril.
+    582043|00000000||Baiklah.
+    582072|00000000||Apakah dia menyembah berhala Nilfgaard, dewa-dewa mereka?
+    582074|00000000||Bagaimana aku bisa tahu? Aku wanita yang baik.
+    582076|00000000||Seharusnya dia sendiri yang memberitahumu. Dia akan melakukannya jika kau menusuknya dengan besi panas.
+    582047|00000000||Para Nilfgaardian sudah pergi.
+    582051|00000000||Tetapi dia tetap tinggal! Kita harus mengusirnya dari sini!
+    579073|00000000||Dia tidak ada di daftar. Apa yang dia lakukan? Tepatnya.
+    579075|00000000||Dia bersekongkol dengan mereka! Bekerja sama dengan mereka! Merencanakan! Menyusun siasat! Melawan raja!
+    579083|00000000||Pelko Sambor, berumur lima puluh tahun, dua anak, ladang gandum hitam, dan satu kambing.
+    579084|00000000||Lakukan sesukamu. Aku cuma bilang saja.
+    579046|00000000||Sudah kubilang. Dia bekerja dengan kaum Hitam. Tpff!
+    575034|00000000||Di sini, tuan! Itu dia orangnya!
+    575055|00000000||Apa kau sudah gila?
+    575023|00000000||Aku langsung tahu mereka itu orang Nilfgaard! Maksudku, mata-mata. Dia sudah menyembunyikan mereka selama seminggu sekarang.
+    575025|00000000||Kau yakin?
+    575026|00000000||Oh, ya – Skaro memang licik dari dulu. Pernah merebut ladangku, si pencuri itu. Akan kutunjukkan dia padamu, kutunjukkan rumahnya. Ayo!
+    577991|00000000||Ayolah. Akan kutunjukkan sesuatu.
+    572153|00000000||Apa yang kau tawarkan?
+    572421|00000000||Sampai jumpa.
+    572154|00000000||Selamat tinggal.
+    572152|00000000||Apa yang kita punya kemarin?
+    572155|00000000||Apa yang kita minum kemarin? Setelah oak spirit yang hangus?
+    572156|00000000||Brandi plum tiga kali sulingan milikku sendiri. Semua orang membicarakannya, padahal aku baru saja membuka tongnya.
+    572644|00000000||Kemungkinan mendapatkan lebih banyak pelanggan sekarang.
+    572647|00000000||Sejujurnya, aku kewalahan menghadapi kalian semua. Tapi, ya, tempat ini mungkin akan lebih ramai saat petang tiba.
+    572862|00000000||Aku tidak mengerti mengapa istri pemilik penginapan tua ini meninggalkan kedai ini dan pindah ke Rustone.
+    572151|00000000||Sayangnya, persediaan susu masam sudah habis… jika kepalamu pusing, tentu saja.
+    577752|00000000||Hmm.
+    577753|00000000||Nasib buruk.
+    577751|00000000||Jejak lama, tapi…
+   1044165|002e13b4||Bear
+    575125|00000000||Kau baru saja mengarang cerita ini? Sungguh imajinasi yang luar biasa untuk seseorang yang sadar.
+    575503|00000000||Geralt akan menjamin saya. Katakan padanya - saya selalu mengatakan bahwa saya seorang bangsawan.
+    575505|00000000||Benar. Kau selalu mengatakan itu.
+    575507|00000000||Hanya saja tidak ada yang mau repot-repot memverifikasinya, hahahah.
+    575509|00000000||Ada apa dengan urusan penghitungan ini tiba-tiba?
+    575527|00000000||Baiklah, saat kita akhirnya meninggalkan lubang kotoran terkutuk ini, aku berencana untuk merebut kembali warisanku - gelar dan tanah yang menjadi hakku.
+    575588|00000000||Dan apa yang akan kau lakukan dengan mereka?
+    575590|00000000||Punya rencana untuk semua tanah dan gelar ini?
+    575592|00000000||Aku akan mengambil alih mereka. Tentu saja, ada juga masalah keturunan...
+    575594|00000000||Begitukah? Berarti kau akhirnya menemukan seorang gadis yang pantas untuk Dandelion yang hebat?
+    575595|00000000||Sahabat dan pendampingku tersayang, mengapa, hatiku hanya tertuju pada Priscilla, yang juga dikenal sebagai Callonetta.
+    575617|00000000||Mungkin hatimu iya… tapi bagian tubuhmu yang lain…
+    575619|00000000||Aku tersinggung dengan sindiran itu! Dan aku ingatkan bahwa kau sedang berbicara dengan seorang bangsawan!
+   1075523|00000000||Tidak perlu sampai marah begitu. Lebih baik jika kau menceritakan tentang kekasihmu itu.
+   1075532|00000000||Dia sudah pulih. Kesehatan fisiknya sudah kembali sepenuhnya. Secara mental - hampir.
+   1075534|00000000||Sudah pulih? Apa yang kulewatkan?
+   1075536|00000000||Ah, begitu… Ujung-ujungnya tidak mendengar tentang itu?
+   1075538|00000000||Dia diserang. Kira-kira saat kau berada di Novigrad. Bajingan itu menyakitinya dengan sangat mengerikan.
+   1075540|00000000||Tapi seperti yang kubilang, dia sudah mulai membaik. Bahkan sudah mulai tampil lagi. Puji para dewa.
+   1075529|00000000||Sudah pulih, sebagian besar. Bahkan mulai bernyanyi lagi. Nada suaranya sedikit lebih rendah, serak… Malah terdengar sedikit lebih baik.
+   1075546|00000000||Terima kasih sudah membantu waktu itu, Geralt. Sangat berarti. Sungguh.
+   1075548|00000000||Untuk apa gunanya teman…?
+   1075542|00000000||Maaf aku tidak bisa membantumu. Harus--
+   1075544|00000000||Lupakan saja, Geralt. Selesai dan berlalu.
+   1075550|00000000||Sampaikan salam terbaikku padanya.
+   1075552|00000000||Jangan khawatir, aku akan melakukannya. Beri dia sebuah ciuman, bahkan - sedikit darimu, sebagian besar dariku!
+    570444|00000000||Aku hendak berburu.
+    571969|00000000||Aku pergi berburu kelinci. Dandelion?
+    571971|00000000||Senang dapat sup kelinci. Tapi membeku untuk mengumpulkan bahan-bahannya? Aku tidak mendaftar untuk itu.
+    571973|00000000||Aku akan mengumpulkan rempah dan bumbu. Tidak ada sup yang lengkap tanpa thyme yang bermandikan matahari dan aroma rosemary…
+    571975|00000000||Wahai, ladang-ladang dipenuhi dengan rosemary yang bermekaran seperti liar tepat sebelum Yule, bukan?
+    571977|00000000||Itulah mengapa aku akan mengumpulkan tumbuhanku dari dapur.
+    575654|00000000||Eh, sampai jumpa.
+   1061558|00000000||Kalian semua tidak punya hati! Bahkan para Hitam itu lebih memiliki belas kasihan!
+   1061560|00000000||Oh, kaum Hitam menunjukkan banyak hal padamu, kurasa, mungkin bahkan membayarmu, ya? Aku pernah melihat yang lebih buruk…
+   1061562|00000000||Masuk ke dalam, wanita. Tidak bijaksana membuat keributan.
+   1061564|00000000||Heheheh.
+   1061553|00000000||Dua karung barley, satu karung buckwheat, tiga ayam yang tidak terlalu gemuk, dan satu kambing kurus seperti rumput.
+   1061702|00000000||Apakah hanya itu?
+   1061704|00000000||Siap, tuan. Saya sudah periksa dua kali untuk memastikan mereka tidak menyembunyikan apa pun.
+   1061555|00000000||Kalau begitu lihat lagi untuk ketiga kalinya. Cepat!
+    574465|00000000||Maksudnya mereka akan membakar para penyihir.
+    574466|00000000||Di mana mereka akan menemukan para penyihir di sekitar sini?
+    574485|00000000||Oh, jangan khawatir, mereka pasti datang.
+    584377|00000000||Siapakah Lord Dagborg ini? Apakah dia kerabat bangsawan yang sebelumnya?
+    584379|00000000||Bagaimana aku bisa tahu?
+    575975|00000000||Apa yang ia katakan?
+   1008572|00000000||Akan ada pajak baru.
+    578012|00000000||Benar-benar tertarik?
+    578015|00000000||Kau sungguh tertarik?
+    578018|00000000||Benar sekali. Kau sendiri yang mengatakannya - bahwa griffon kerajaan adalah pemandangan langka.
+    578020|00000000||Tidak terlalu langka. Berani bertaruh kita harus membantai beberapa lagi sebelum kita kembali ke Kaer Morhen. Tapi kalau kau ingin melihat sarangnya, letaknya di atas bukit.
+    578025|00000000||Kemarilah!
+    578022|00000000||Kita harus mengambil jeratnya.
+    578031|00000000||Mislav akan mengumpulkannya. Dan mungkin kita harus mencoba berburu di sepanjang jalan.
+    578065|00000000||Pagi ini saja, kelinci sudah menjadi masalah hidup dan mati.
+    578067|00000000||Sejujurnya, aku hanya ingin berjalan-jalan bersamamu.
+    578069|00000000||Baiklah. Sarang itu ada di atas bukit. Bangkai Griffin mungkin masih ada di sana.
+    578071|00000000||Mmm, indah sekali!
+    578011|00000000||Kita harus mengumpulkan perangkapnya.
+    577994|00000000||Tidak sanggup lagi berburu kelinci?
+    577996|00000000||Tch. Tidak juga.
+    577998|00000000||Sekarang apa?
+    578000|00000000||Tidak ada. Hanya duduk, menunggumu. Di sini menyenangkan.
+    578002|00000000||Ah, tunggu sampai kau melihat Dol Blathanna di musim dingin. Dan juga Blue Mountains.
+    578010|00000000||Kita akan pergi ke timur segera setelah salju mencair. Aku rasa kita sudah terlalu lama menetap di sini…
+    578004|00000000||Kau berjanji akan menunjukkan sarang griffin itu padaku sebelum kita pergi. Ayo pergi sekarang.
+   1061583|00000000||Tuan... Gandumku...
+   1061585|00000000||Jangan ikut campur. Operasi militer sedang berlangsung.
+   1061726|00000000||Di ladangku? Di tengah biji-bijianku? Tahukah kau nilainya?
+   1061587|00000000||Jadi, kami menggali peti berisi emas Kekaisaran Nilfgaard di dekat garis batas tanahmu. Berani bertaruh harga gandummu lebih mahal?
+   1061728|00000000||Kini, menurutku jika kita teliti, kita mungkin akan menemukan lebih banyak. Di tengah-tengah gandummu…
+   1061730|00000000||Tapi--
+   1061732|00000000||Pergilah! Dan pastikan kau tetap di desa. Kami ingin bicara denganmu.
+   1061581|00000000||Lebih dalam lagi! Gali lebih dalam!
+   1061724|00000000||Kalian harus menyisir setiap inci, paham?! Setiap lubang tanah sekecil apa pun!
+    458124|f759b018||Prajurit Nilfgaard
+    577129|00000000||Manusia serigala…
+    552365|00000000||Brr, dinginnya.
+    563748|00000000||Ayo.
+    579546|00000000||Hm?
+    578145|00000000||Baiklah. Cukup sudah. Mari kita memancing.
+    578135|00000000||Ciri? Apa yang kau bicarakan?
+    578138|00000000||Maaf. Ini hanya… ini bukan saat yang tepat.
+    578141|00000000||Mau kembali?
+    578125|00000000||Apa?
+    577573|00000000||Sedikit lebih cepat - hanya itu yang dibutuhkan untuk merobek bahumu hingga terbuka lebar.
+    577574|00000000||Tapi tidak, dan memang tidak terjadi. Kami membunuhnya. Apa maksud semua ini?
+    577575|00000000||Kau marah, ingin membongkar semua yang ada di benakmu. Tapi jika ceroboh, lain kali--
+    577576|00000000||Apa kau tidak mengerti?! Tidak akan ada kesempatan berikutnya!
+    577680|00000000||Aku akan berimprovisasi. Tunggu di sini.
+    577682|00000000||Dengan bom.
+    577676|00000000||Sial…
+    577677|00000000||Haruskah kita pergi?
+    577678|00000000||Tidak, tidak mungkin.
+    578161|00000000||Danau ini pasti penuh dengan ikan perch, bream, atau pollard. Mmm... pollard segar - kau mau?
+    578165|00000000||Aku tidak keberatan, tapi... apakah kita berencana menunggu di sini sampai dia pergi?
+    578167|00000000||Tidak, kita akan membuatnya takut.
+    578171|00000000||Bagaimana?
+   1061579|00000000||Ah, malang nian Milos.
+   1061773|00000000||Aku tak melihat alasan untuk kasihan. Dia sudah terlalu akrab dengan Si Hitam. Balasan yang setimpal.
+   1061777|00000000||Hmm. Sebulan lalu dia menatapku dengan aneh. Sekarang aku tahu alasannya.
+   1061775|00000000||Harta karun Nilfgaard! Dia tak membocorkan sepatah kata pun pada kita tentang hal ini.
+   1061779|00000000||Aku jadi bertanya-tanya, apa yang akan mereka gali.
+   1061571|00000000||Kau lihat? Orang Redania di ladang Milos - membajak, menggali semuanya?
+   1061573|00000000||Sekarang?! Mereka akan menghancurkan hasil panennya, menginjak-injak biji-bijian!
+   1061575|00000000||Pfff, gandum! Orang-orang bilang si Hitam mengubur sesuatu di ladang itu, memerintahkan Milos untuk menabur gandum untuk menyembunyikannya.
+   1061769|00000000||Aaah!
+   1061771|00000000||Ayolah. Mari kita lihat apa mereka menemukan sesuatu.
+    575860|00000000||Di sana, di gubuk itu!
+    575853|00000000||Tolong, lepaskan aku…
+   1059138|00000000||Tunggu dulu, tuan! Aku mohon!
+   1059141|00000000||Ada masalah apa?
+   1059143|00000000||Para prajurit sudah mengikat mereka! Di sana! Di gubuk itu!
+   1062036|00000000||Siapa yang terikat?
+   1062038|00000000||Mereka menangkap ayahku! Dan Paman Bogurt! Dan Klimko! Tolong aku!
+    578973|00000000||Aku mungkin akan mempercayaimu jika kau menunjukkan sepasang galligaskin batiste bermonogram padaku.
+    578986|00000000||Haha, lebih mungkin kau hanya akan bilang aku mencurinya.
+    578988|00000000||Heheheh.
+    578975|00000000||Orang-orang bodoh.
+    578978|00000000||Bukankah kau seharusnya berada di suatu tempat?
+    578980|00000000||Ya.
+    578983|00000000||Baik.
+    579026|00000000||Di mana kau setuju untuk bertemu?
+    579028|00000000||Di dekat pondok pemburu.
+    579007|00000000||Aku mungkin bisa mempercayaimu jika kau menunjukkan sepasang galligaskin batiste bermonogram padaku.
+    579009|00000000||Atau lebih mungkin, Anda hanya akan mengatakan saya mencurinya.
+    579011|00000000||Heheheh.
+    579013|00000000||Orang-orang bodoh.
+    579016|00000000||Kau seharusnya berada di suatu tempat.
+    579018|00000000||Dulu.
+    579021|00000000||Baik.
+    579030|00000000||Di mana kalian akan bertemu?
+    579032|00000000||Di dekat pondok pemburu.
+    579035|00000000||Bolehkah aku meminta lagi minuman keras yang kau puja-puja kemarin?
+    579037|00000000||Tidak, aku harus pergi. Sudah berjanji akan berada di pondok pemburu saat fajar menyingsing.
+    579039|00000000||Oh, benar, itu benar - berburu kelinci.
+    579041|00000000||Baiklah.
+    578990|00000000||Aku mungkin bisa mempercayaimu jika kau menunjukkan sepasang galligaskin batiste bermonogram padaku.
+    578992|00000000||Hahaha. Lebih mungkin kau hanya berkata aku mencurinya.
+    578994|00000000||Heheheh.
+    578996|00000000||Orang-orang bodoh.
+    578920|00000000||Senang melihat kudanya berada di tangan yang baik.
+   1074799|00000000||Yang terbaik. Milik pemiliknya. Apa kau merindukanku, Gulden, huh? Apa kau merindukanku?
+   1074801|00000000||Menurutku dia melakukannya. Kabur begitu dia menyadari kehadiranmu. Menjatuhkan siapa pun yang menghalangi jalannya.
+   1074803|00000000||Um… Apa kau ingat ada yang memanggilnya dengan sebutan lain? "Ketiak membajak" atau semacamnya?
+   1075628|00000000||Tapi ada satu orang di sini yang sumpahnya aneh. Tetanggaku, Mirko. Kuberikan Gulden padanya untuk dirawat ketika aku pergi… Seharusnya aku menemuinya, pasti dia khawatir.
+   1075631|00000000||Ini… tanda terima kasihku. Karena sudah mengejar Gulden, memastikan dia baik-baik saja.
+    578904|00000000||Kelihatan kudanya berada di tangan yang tepat.
+    578951|00000000||Dan pada akhirnya, Radovid si gila yang menang. Bahkan prajurit rendahan tahu bahwa orang itu kehilangan akal sehatnya.
+   1075606|00000000||Tapi situasinya mungkin akan membaik. Orang-orang bilang Kanselir Dijkstra itu bijaksana, memerintah dengan akal sehat…
+   1075608|00000000||Bijaksana? Mungkin lebih akurat kalau disebut licik.
+    578953|00000000||Tapi aku bertanya-tanya apa yang menantiku di rumah nanti…
+    578955|00000000||Aku tidak melihat kaisar mengambil Novigrad, tapi aku tidak menyesalinya. Kota yang indah…
+    578910|00000000||Sudah lama pergi?
+    578912|00000000||Setahun, tidak juga. Tapi rasanya lebih lama, biar kuberitahu padamu.
+    578924|00000000||Mereka memaksamu untuk bergabung?
+    578914|00000000||Ah, tidak. Aku dulunya bersemangat untuk bertempur. Kupikir aku akan membawa pulang lebih dari sekadar bekas luka di punggungku.
+    578922|00000000||Memang sempat melihat sebagian dunia ini. Beberapa pertempuran dahsyat. Beberapa jenderal terkenal dari jauh. Dan banyak anak haram jadah.
+    578903|00000000||Lama tidak kelihatan?
+    578902|00000000||Kau berada di pihak mana?
+    578906|00000000||Kau bertempur untuk pihak mana?
+    578908|00000000||Sama seperti kebanyakan orang - demi diriku sendiri. Berjuang untuk tetap hidup.
+    578918|00000000||Mati tetaplah sama - tanah dan omong kosong, entah itu di bawah elang Redania atau matahari kekaisaran. Tak ada kemuliaan di dalamnya.
+    578885|00000000||Tak kusangka wanita itu masih mengenaliku setelah bertahun-tahun lamanya…
+    578899|00000000||Mereka cerdas, dan bisa terikat – mirip seperti manusia. Aku pernah melihat perwira menangisi kuda tunggangan mereka yang gugur...
+    578901|00000000||Walaupun ratapan wanita dan tangisan bayi tidak sedikit pun menggerakkan mereka.
+    578957|00000000||Kabar angin mengatakan kaisar meracuni tentaranya sendiri. Dasar politik. Sungguh tak terbayangkan.
+    582809|00000000||Oh, terima kasih untuk itu, Witcher. Sudah kubilang pada para pemuda dulu bahwa kau orang baik, dan seharusnya kami tidak mengambil perahumu.
+    583261|00000000||Kudengar kau terjun ke dunia investasi, pengelolaan aset…
+    583263|00000000||Aye, aye - investasi dalam aset bergerak. Yah, zaman sekarang kau tak pernah tahu kapan--
+    583265|00000000||Aku mengerti, cawan emas tambahan itu bisa jadi berguna.
+    583267|00000000||Apa yang kau lakukan dengannya?
+    583268|00000000||Uh, kami tidak memilikinya. Sudah menemukan pembeli. Tuan Mirrory, bukan? Nama yang lucu, tapi membayar dengan koin yang bagus.
+    583274|00000000||Kami akan membaginya denganmu, sungguh, tapi kau tampak seperti orang yang tidak suka dengan hasil curian.
+    583276|00000000||Aye, kau punya kerutan yang benar di wajahmu. Sudah pasti.
+    583286|00000000||Aku tidak butuh koinmu.
+    583287|00000000||Aheheheh! Lihat dia, tersinggung sekali! Kau akan mengira kita menunjukkan padanya foto seorang gadis telanjang.
+    583290|00000000||Para Witcher punya aturan sendiri. Tidak boleh mencuri, tidak boleh mencolek wanita di kedai, dan tidak boleh menyerang pengelana.
+    583292|00000000||Kami membuat pengecualian. Terutama untuk para pengembara.
+    583294|00000000||Eh, oh... er... Selamat tinggal, Witcher.
+    583278|00000000||Jangan khawatir. Aku tidak menginginkan koinmu.
+    583277|00000000||Karena kau memaksa, akan kuambil koin ini.
+    583279|00000000||Tak pernah menolak teman. Sebenarnya, aku akan dengan senang hati mengambil beberapa koin itu.
+    583281|00000000||Etika para Witcher. Cih! Dunia ini menuju kehancuran.
+    583284|00000000||Setidaknya kami menyikat perahunya.
+    582142|00000000||Mereka datang untuk kita! Bersembunyi!
+   1059837|00000000||Zzzzzz… heh. Heh?
+    583252|00000000||Apa yang sedang terjadi?
+    582143|00000000||Kalian tidak melihat kami!
+    583244|00000000||Bagaimana kau bisa berakhir di sini?
+    583246|00000000||Urusan kami membawa kami ke sini. Masa-masa sulit, kau tahu. Harus mencari koin di mana pun bisa.
+    583249|00000000||Apakah orang-orang di sini membutuhkan juru ukur?
+    583255|00000000||Kita telah mengalihkan upaya kita. Investor sekarang.
+    583258|00000000||Investor?
+    583179|00000000||Apa yang kau lakukan di sini?
+    583180|00000000||Kau mencuri perahuku.
+    583184|00000000||Kau mencuri perahuku.
+    583189|00000000||Dipinjam. Kami tahu benda itu milikmu, dan memang masih milikmu. Kau tak berpikir kami akan melakukan hal seperti itu pada teman seperti dirimu - menghabisimu hingga tak punya apa-apa saat kau tertidur karena mabuk?
+   1059839|00000000||Zzzzzz… mheh… hm? Oh, bagus. Heheheh zzzzz…
+    583192|00000000||Jadi, akan kau kembalikan perahuku?
+    583236|00000000||Untuk apa kau butuh perahu di semak belukar seperti ini, demi para dewa?
+    583238|00000000||Baiklah, lupakan saja apa yang kukatakan tadi.
+    583996|00000000||Baiklah. Keluar.
+    583166|00000000||Bagaimana perjalananmu? Lancar?
+    582136|00000000||Kau masih saja membahas bak bocor di Isle of Mists itu? Beruntung kau dan gadis itu tidak ada di sana bersama kami.
+    583171|00000000||Kau tetap takkan muat. Perahu itu sudah sangat penuh, kami hampir tak sampai ke daratan.
+    583173|00000000||Dan baunya seperti pupuk ikan.
+   1059835|00000000||Zzzzzz…
+    579282|00000000||Kau tidak pernah menggendongku di Kaer Morhen, ingat? Hanya Vesemir yang mau.
+    579280|00000000||Ugh!
+    579284|00000000||Harus menunggu sampai sekarang untuk mengingatkanku? Berat badanmu bertambah sejak Kaer Morhen.
+    579287|00000000||{Hahahaha.}
+    579289|00000000||{Hahahah.}
+    579292|00000000||Ciri?
+    579294|00000000||Sebaiknya kita kembali.
+    569886|00000000||Terima kasih banyak! Aku takkan bisa menangkapnya sendiri.
+   1074807|00000000||Alamak jang! Siapa ini? Hubrecht! Itu menjelaskan kenapa Gulden begitu lincah! Menendang-nendang seperti digigit lalat kuda!
+   1074809|00000000||Senang bertemu denganmu, Mirko. Kau tidak berubah sedikit pun. Secuil pun tidak.
+   1074811|00000000||Masuklah. Lepaskan jubahmu, duduklah dekat perapian! Aku akan menambatkan Gulden sebentar dan segera kembali dengan labu!
+    578096|00000000||Dia sudah pergi.
+    577477|00000000||Marah karena dia harus menunggu?
+    577478|00000000||Tidak, bersemangat menjelajahi ladang. Menyiapkan aroma penyamar dan melumasi perangkap rahang seorang diri.
+    577479|00000000||Dia pasti akan menjadi pemburu yang hebat, bukan?
+    577480|00000000||Ah, tidak. Yang itu terlalu tidak sabaran.
+    578109|00000000||Mungkin menangkap kelinci dengan tangan kosong, memasukkannya ke dalam perangkap karena mereka terlalu lambat untuk masuk sendiri.
+    577481|00000000||Ke mana dia pergi?
+    578103|00000000||Tidak jauh. Di sebelah sana.
+    578106|00000000||Selamat tinggal.
+    574033|00000000||Dimengerti?
+    574039|00000000||Dia bisa menjadi teman, dia bisa menjadi saudaramu - aku tidak peduli.
+    578814|00000000||Para pengkhianat harus dieksekusi di tempat. Tanpa pengadilan.
+    574037|00000000||Perampokan karya seni dari kuil atau tempat lain dilarang keras. Semua pelanggaran akan dihukum mati.
+    578858|00000000||Semua barang tersebut akan disita secara resmi. Barang-barang tersebut akan dikemas, disegel, dan diangkut ke Nilfgaard.
+    578861|00000000||Bayaran bonus akan diberikan sesuai dengan itu saat kita kembali.
+    172334|06c10782||Wanita
+    568547|00000000||Tolong aku!
+    568544|00000000||Heeeeeyyyy! Sialan! Ooooow! Sakitnya telinga!
+    595891|fbee3e23||Petani
+   1061290|00000000||Kita berbaris dalam dua jam!
+   1061734|00000000||Pria mana pun yang tidak siap siaga dengan pakaian lengkap akan dianggap sebagai desertir.
+   1061736|00000000||Kalian semakin malas saja, bajingan, minum bir gandum Temeria kalian!
+   1061738|00000000||Aku akan mengingatkan apa artinya ini - pasukan kekaisaran berbaris!
+    577221|00000000||Apa yang telah dilakukan oleh Nenek Sihir itu padamu?
+    577308|00000000||Mencuri medali putriku.
+    577310|00000000||Dengarkan kata-kataku. Crone akan bertarung seperti wolverine yang diburu. Dia mungkin melukaimu, bahkan membunuhmu…
+    583061|00000000||Kenapa mengambil risiko? Carikan gadis itu liontin baru. Kesedihannya akan berlalu seiring waktu.
+    577312|00000000||Tidak, tidak akan. Putriku sudah meninggal.
+    577218|00000000||Baiklah.
+    577223|00000000||Bicaralah.
+    577224|00000000||Ada sarang serigala di dekat sini. Anak-anak serigala ada di dalam. Bawa mereka keluar dari rawa.
+    577225|00000000||Kenapa?
+    577226|00000000||Mereka tidak akan bertahan di sini, atau mereka akan berubah menjadi sesuatu… yang jahat.
+    578819|00000000||Baiklah.
+    578948|00000000||Tidak.
+    577217|00000000||Tidak.
+    577141|00000000||Tidak ada. Berapa banyak yang sudah kau bunuh? Berapa banyak lagi yang mungkin akan kau bunuh?
+    577142|00000000||Entahlah. Kebanyakan aku tidak punya pilihan. Memang zaman yang jahat.
+    577143|00000000||Benar sekali.
+    577182|00000000||Permintaan terakhir?
+    577139|00000000||Tidak.
+    577212|00000000||Di sana satu. Temukan Nenek Sihir, tuntun aku melewati rawa - ke tempatnya.
+    577213|00000000||Lalu?
+    577214|00000000||Baiklah, akan kulihat nanti.
+    577215|00000000||Ugh… Penyihir itu, apa yang telah dia lakukan padamu?
+    577216|00000000||Mencuri medali putriku.
+    577304|00000000||Jika boleh… mengapa mengambil risiko itu? Crone akan melawan. Seperti wolverine yang diburu, dia akan melawan. Dia bahkan mungkin melumpuhkan, atau membunuhmu.
+    583084|00000000||Carikan gadis itu liontin baru. Kesedihannya akan berlalu seiring waktu.
+    577305|00000000||Tidak, tidak akan. Putriku sudah mati.
+    577307|00000000||Benar, saya mengerti. Mulai.
+    577140|00000000||Ada satu.
+    577130|00000000||Siapa kau?
+    577131|00000000||Kau tahu siapa aku. Dan kenapa aku di sini.
+    577132|00000000||Memang. Kau tak perlu... Aku bukan lagi ancaman. Aku kelaparan, karena rawa ini telah diracuni. Aku tak punya kekuatan untuk memburu manusia.
+    577133|00000000||Apakah Nenek Sihir memanggilmu?
+    577134|00000000||Dalam tidurku… dulu aku bermimpi serigala. Sekarang aku bermimpi kelaparan, rasa sakit, dan darah.
+    577135|00000000||Di mana dia?
+    577136|00000000||Di sana... di rawa-rawa.
+    577181|00000000||Tidak adakah jalan lain?
+    573702|00000000||Itu hanya rumor. Kaisar tidak punya alasan untuk menjarah Novigrad. Sama saja memindahkan koin dari satu saku ke saku yang lain.
+    573703|00000000||Ayahku mengklaim ada sebuah brankas di bawah Kuil Api Abadi. Dan kaisar akan mengosongkannya untuk menyewa tentara bayaran.
+    573704|00000000||Ini berbeda. Para pedagang Novigrad hampir tidak akan protes melihat kaisar membubarkan para pendeta ke seluruh penjuru angin.
+    516508|b0678eeb||Horse
+   1061683|00000000||Semakin jauh kita mengembara dari Api Suci dari Satu Kepercayaan Sejati, semakin luas kegelapan takhayul.
+   1061362|00000000||Di daerah sini, mereka bahkan tidak tahu seberapa sering mereka menghujat Api Suci.
+   1061684|00000000||Tentu saja di sini lebih baik. Para bidah Novigrad menjadi semakin pintar.
+   1061686|00000000||Tunjukkan pada mereka besi yang membara merah dan anak-anak anjing itu menjeratmu dalam perdebatan etis.
+   1061366|00000000||Sepertiku lihat, ini lebih banyak bahan bakar untuk api unggun di sini. Kita mendarat dengan baik, tidak diragukan lagi.
+    577544|00000000||Seharusnya kita berlatih hari ini.
+    577545|00000000||Baik.
+    577546|00000000||Besok saat matahari terbit, ya?
+   1068722|00000000||Bekerjalah sekeras aku bekerja di masa lalu.
+   1068724|00000000||Mungkin sudah lama sejak seseorang menunjukkan seberapa banyak yang masih harus kau pelajari.
+    577547|00000000||Baiklah.
+   1068727|00000000||Ehem. Hampir sampai.
+    553394|00000000||Apakah kau ingat saat aku berlatih dengan pendulum?
+   1068716|00000000||Betapa takutnya aku takkan berhasil, namun kau melarangku menyerah?
+   1068718|00000000||Badanku lebam-lebam hampir sepanjang waktu. Pendulum itu sungguh mimpi buruk.
+    553397|00000000||Bagaimana bisa aku lupa?
+    553398|00000000||Bulan-bulan di Kaer Morhen itu – berlalu begitu cepat.
+    562408|00000000||Kuharap kita menghabiskan lebih banyak waktu bersama saat itu.
+    578869|00000000||Siapa namamu, manusia serigala?
+    578870|00000000||Berem.
+    578871|00000000||Antar aku menuju Crone, Berem.
+    577227|00000000||Mungkin, sekali, di waktu yang berbeda… aku akan membantu.
+   1065298|00000000||Aku tak tahan melihat ini… Kau harus mati…
+   1065300|00000000||Jangan ikut campur!
+    579153|00000000||Satu anak serigala hidup…
+    579154|00000000||Ayolah, tidak ada waktu untuk itu.
+    579155|00000000||Tidak akan selamat sendiri.
+    579156|00000000||Antar aku ke Nenek Sihir itu.
+    578938|00000000||Dia dekat. Di suatu tempat di sini…
+    578939|00000000||Kembalilah ke mimpi serigalamu, Berem. Selamatkan anak serigala itu. Pergilah, jauh. Temukan istri serigala yang rupawan untukmu. Dan hiduplah.
+    578940|00000000||Biarkan aku membantumu.
+    578941|00000000||Tidak.
+    578942|00000000||Ingat – dia akan bertarung seperti beruang madu yang terpojok. Dia bisa membunuhmu.
+    578943|00000000||Aku tahu. Sekarang pergi.
+   1061689|00000000||Aku tak mau banyak bicara soal politik karena aku tak tahu banyak. Tapi yang paling utama - kau harus punya aset, selalu.
+   1061691|00000000||Tiga ratus lima puluh, tiga ratus enam puluh…
+   1061693|00000000||Rampas dompet mereka, dan hati serta pikiran mereka akan mengikuti.
+   1061695|00000000||Empat ratus sepuluh, empat ratus dua puluh…
+   1061697|00000000||Kaum Hitam meninggalkan banyak hal juga. Peti yang kita temukan, itu… berapa banyak?
+   1061699|00000000||Empat ratus… Demi Dewa, sudah kubilang! Entah aku berhenti minum, atau kalian berhenti menggangguku!
+    583007|00000000||Keputusasaan melahapmu bagai belatung melahap bangkai!
+    583009|00000000||Dagingmu diobati dengan racun… manis dengan rasa sakit.
+    583011|00000000||Dia juga menderita. Sengsara dan sendirian. Oh, sungguh sendirian…
+    583013|00000000||Ini akan menghantuimu selamanya.
+    579063|00000000||Tidak lagi.
+    582987|00000000||Apakah kau ingin mati, Witcher? Apakah kau ingin penderitaanmu berakhir?
+    578944|00000000||Kau telah berubah. Kau menderita.
+    578946|00000000||Kau mencari kematian, aku bisa merasakannya. Aku tahu bau napas orang yang ingin bunuh diri… Pertanda tidak berbohong.
+    578947|00000000||Pelacur kecil itu, darah terkutuknya... Dia membantai saudara-saudara perempuanku. Aku sendirian - ini semua gara-gara kau.
+    584873|00000000||"Kilatan yang membelah…"
+    584867|00000000||"Dubhenn haern am glâdeal, morc'h am fhean aiesin."
+    584869|00000000||"Kilatan yang menembus kegelapan, cahaya yang memecah malam."
+    584871|00000000||Baik.
+    584855|00000000||Bahasa Elder Klasik runes. Tanpa gaya, sederhana dan tepat.
+    584857|00000000||Tentu saja.
+    584859|00000000||Ini milikmu. Jika kau ingin mengujinya - para jongosku sudah menyiapkan boneka latihan.
+    584861|00000000||Mhm. Pembayaranmu - hanya permata, seperti yang diminta.
+    584863|00000000||Jika kau mencari pekerjaan, kudengar ada striga yang mengintai Hutan Maribor.
+    584864|00000000||Terima kasih. Harus mengunjungi kedai dulu, tapi setelah itu… siapa yang tahu?
+    584865|00000000||Semoga berhasil dalam perjalananmu, Witcher.
+    584895|00000000||"Zireael." Swallow.
+    584872|00000000||"Zireael."
+    584875|00000000||Kau terlambat.
+    584877|00000000||Para prajurit…
+    584879|00000000||…menghalangi jalan, aku tahu. Tidak masalah. Kau punya itu?
+    584881|00000000||Sesuai kesepakatan.
+    584883|00000000||Bilahnya setinggi tiga puluh delapan setengah inci. Berat - di bawah 40 ons. Inti baja siderit berlapis Silver. Ukiran dan runes di sepanjang bilah dan gagangnya.
+    584885|00000000||Sangat indah.
+    584887|00000000||Aku sudah menggeluti bidang ini selama tiga dekade. Hanya pendekar pedang terbaik yang punya uang untuk barang daganganku.
+    584889|00000000||Saat aku bilang tak ada Witcher yang memiliki, atau pernah memiliki, senjata yang lebih baik, kau seharusnya percaya padaku.
+    584891|00000000||Reputasimu mendahuluimu, Guru Ort. Aku takkan pernah meragukanmu.
+    584893|00000000||Prasasti itu, seperti yang kau minta…
+    575206|00000000||Orang tua itu selalu menyayangiku. Dia bisa merasakan bahwa aku adalah pria berkeluarga, pria yang cinta damai… Baik hati seperti dirinya.
+    575224|00000000||Tak pernah terpikir olehnya untuk tidak mengakuiku jika bukan karena nenek sihir yang kupanggil "saudari" itu.
+    575226|00000000||Siapa namanya tadi? Count Julian Alphonzo de apa?
+    575232|00000000||Viscount Julian Alfred Pankratz de Lettenhove.
+    575233|00000000||Hahahahah!
+    575234|00000000||Tidak percaya padaku? Tunggu saja - kau akan menghapus seringai keraguan dari wajahmu itu saat kita mengunjungi tanah milikku!
+    575467|00000000||Hahahahah!
+    577548|00000000||Hati-hati sekarang.
+    577549|00000000||Ini bukan saatnya kau menceramahiku.
+    577550|00000000||Ciri, tunggu. Ada sesuatu di–
+    577551|00000000||Kita sungguh tidak perlu bermain kucing-kucingan.
+    577552|00000000||Ciri!
+    581646|00000000||Mengaku, serahkan mereka, dan kau mungkin bisa keluar dari sini hidup-hidup.
+    581648|00000000||Apa dia memberitahumu ini?
+    584960|00000000||Silakan, geledah saja rumahku. Kau takkan menemukan apa pun dan siapa pun.
+    581649|00000000||Akan kita lihat nanti.
+    576003|00000000||Ampun, Tuan…
+    576004|00000000||Cukup!
+    584988|00000000||Aku? Tidak mungkin! Apa dia bilang begitu?
+    581635|00000000||Ikut bersama kami.
+    584991|00000000||Hehehe.
+    584993|00000000||Bajingan kau!
+    585004|00000000||Bawa dia.
+    575076|00000000||Mereka bilang kau melindungi mata-mata Kekaisaran Nilfgaard di rumahmu.
+   1059136|00000000||Oi! Kau di sana! Enyahlah! Atas nama raja!
+    575878|00000000||Orang-orang bilang kau menyembunyikan buku-buku terkutuk.
+    575867|00000000||Tuan, a-aku bahkan ti-tida ta-tahu ca-cara mem-baca.
+    575879|00000000||Akan kita lihat nanti.
+    575871|00000000||Demi semua dewa, aku bersumpah bahwa…
+    575884|00000000||Aha! Penghujatan! Sudah lama sejak terakhir kali kita menyeret seseorang di belakang kuda.
+    575883|00000000||Ampun!
+    575971|00000000||Keluar.
+    575986|00000000||Baiklah, mari kita bereskan ini.
+    575987|00000000||Baik.
+    172316|3a2616f8||Pemburu Witcher
+   1055084|06691856||Petani
+    578825|00000000||Aku mencium aroma serigala… dan manusia.
+    578826|00000000||Berapa banyak?
+    578827|00000000||Sepuluh, tidak lebih.
+    578828|00000000||Jangan ikut campur.
+    585744|00000000||Mungkin tertahan.
+   1059036|00000000||Tuan Ort!
+   1061386|00000000||Hmm…
+   1062260|00000000||Radovid punya banyak kesalahan. Ia kejam, gegabah, dan sangat ambisius.
+   1062262|00000000||Namun ia adalah seorang jenius taktik – itu tak terbantahkan. Dengan memimpin pasukan yang jumlahnya jauh lebih sedikit dari musuhnya, ia dengan mudah mengalahkan penjajah dari selatan.
+   1062264|00000000||Elang Redania melebarkan sayapnya, mengambil seluruh Utara, termasuk Novigrad, di bawah mereka.
+   1062266|00000000||Perang Utara ke-3 adalah bentrokan antara dua ahli strategi hebat: Radovid V, yang dikenal sebagai "Sang Tegas," dan Emhyr var Emreis.
+   1062268|00000000||Keduanya tampak tak terkalahkan, namun keduanya dikalahkan. Nilfgaard, menyerbu dari selatan, dipukul mundur di medan perang, sementara "pemimpin tertinggi" Utara menjadi korban pembunuhan.
+   1062270|00000000||Namun Redania berdiri sebagai pemenang, dan seorang pria yang selama ini beroperasi dalam bayangan mengambil alih tampuk kekuasaan. Pria itu adalah Sigismund Dijkstra.
+   1062254|00000000||Perang Utara ke-3 telah berakhir – sang penjajah dari selatan meraih kemenangan penuh.
+   1062256|00000000||Karena taktik jenius Radovid telah direnggut, Kerajaan Utara tak mampu menahan legiun Emhyr yang tak terhitung jumlahnya.
+   1062258|00000000||Bendera hitam muncul di atas Novigrad dan seluruh Redania.
+   1062273|00000000||Dengan kemenangan dalam perang melawan Kekaisaran Nilfgaard yang telah diraih, Radovid melanjutkan perburuan penyihirnya.
+   1062275|00000000||Sama seperti di Novigrad, obor-obor menyala di Temeria dan Aedirn, tanah yang kini "dibebaskan" oleh raja Redania. Dalam upaya pembaruan moral, ahli herbal biasa, pellars, penyembuh, dan non-manusia – semua yang dianggap bidah – dibunuh secara massal.
+   1062277|00000000||Bagi banyak orang, kebebasan di bawah tongkat kerajaan Radovid terbukti lebih tragis daripada perhambaan kepada yang lain.
+   1062279|00000000||Setelah duduk dengan mantap di kursi kanselir, Dijkstra memerintah Utara yang menang dengan caranya yang sinis dan kejam.
+   1062281|00000000||Dia tahu bahwa untuk menjaga kedamaian, dia harus bersiap untuk perang. Mengikuti contoh Kekaisaran Nilfgaard, dia mengonsolidasikan kekuasaannya atas tanah yang luas melalui program pemukiman dan industrialisasi yang ekstensif.
+   1062283|00000000||Semua demi kebaikan rakyatnya – meskipun sering kali bertentangan dengan keinginan mereka.
+   1062285|00000000||Lelah dengan serangan pemberontak, Emhyr var Emreis mengalah, memulihkan Temeria sebagai wilayah di bawah kekuasaan kekaisaran.
+   1062287|00000000||Ketika para gerilyawan meletakkan senjata mereka, kaisar mengalihkan pasukannya ke garis depan lainnya.
+   1062289|00000000||Berkat kemenangan Nilfgaard, rakyat Temeria mendapatkan kembali negara mereka, dan sejarah, sekali lagi, membuktikan bahwa ia penipu ulung.
+   1062291|00000000||Setelah berurusan dengan Radovid, Emhyr var Emreis melakukan hal yang sama dengan musuh di dalam negeri.
+   1062293|00000000||Mata-mata setia kaisar menyebutkan semua nama yang bersekongkol melawannya – pedagang, serdadu, dan kaum ningrat.
+   1062295|00000000||Walaupun pemberontakan mereka hanyalah rencana yang samar, kaisar tidak menunjukkan belas kasihan. Seperti biasanya.
+   1062297|00000000||Selama pasukannya meraih satu kemenangan demi kemenangan, rakyat Emhyr tetap patuh tanpa batas.
+   1062299|00000000||Ketika serangkaian kekalahan memalukan membuktikan bahwa var Emreis bisa dikalahkan, pihak oposisi – yang selama ini bergerak diam-diam – menyerang.
+   1062301|00000000||Para warga kaisar yang pernah menari di atas kuburan musuh-musuhnya kini membaringkannya di makamnya sendiri.
+   1062303|00000000||Sementara Benua berdarah dan dilanda perang, Skellige berkembang di bawah pemerintahan Cerys yang tercerahkan.
+   1062305|00000000||Tidak seperti para pendahulunya, sang ratu muda tidak menyerbu pantai asing, tetapi lebih memilih untuk memperhatikan rakyatnya, merawat tanahnya.
+   1062307|00000000||Bangsa yang terikat pulau itu makmur, meskipun taring kejayaannya telah tumpul.
+   1062309|00000000||Walaupun perang di Benua telah berakhir, Hjalmar menolak untuk meletakkan senjatanya.
+   1062311|00000000||Raja muda itu bersumpah untuk menyerang dan membakar pantai Kekaisaran Nilfgaard setiap musim semi. Ia bermaksud untuk menepati janjinya, bahkan dengan harga menenggelamkan rakyatnya dalam darah mereka sendiri.
+   1062313|00000000||Banyak penduduk pulau percaya Svanrige tidak lebih dari sekadar boneka ibunya yang ambisius. Raja muda itu membuktikan bahwa mereka salah, mengabaikan keinginan ibunya dan memerintah dengan tangan besi miliknya sendiri.
+   1062315|00000000||Bosan dengan para jarl dan perseteruan mereka yang tak berkesudahan, dia memutuskan untuk mengubah Kepulauan menjadi monarki absolut yang meniru kerajaan-kerajaan di Benua.
+   1062317|00000000||Apa yang menjadi tekadnya, ia capai, tetapi hanya dengan menumpahkan darah bangsanya sendiri.
+   1062319|00000000||Cirilla Fiona Ellen Riannon, pewaris takhta Kekaisaran Nilfgaard, memilih kehidupan seorang witcher, di Jalur.
+   1062321|00000000||Geralt mengajarinya semua yang dia tahu, setiap keahlian yang dia miliki, lalu mereka masing-masing pergi sendiri-sendiri.
+   1062323|00000000||Tak lama kemudian, kabar tentang sang witcheress berambut abu-abu telah menyebar ke seluruh penjuru Utara – dari Yaruga hingga pegunungan Kovir…
+   1062325|00000000||Setelah bertahun-tahun dalam pengasingan, Ciri kembali ke Nilfgaard, tanah air ayahnya, tempat Emhyr bersiap untuk menobatkannya sebagai penerusnya.
+   1062327|00000000||Wanita itu memiliki kualitas yang diperlukan. Dari ayahnya, ia mewarisi naluri politik seorang permaisuri. Dari Geralt, ia memperoleh rasa kesopanan manusiawi yang sederhana.
+   1062329|00000000||Hanya beberapa raja yang membanggakan kedua sifat tersebut – sungguh disayangkan…
+   1062331|00000000||Untuk Ciri? Itu sulit untuk dikatakan. Semenjak kejadian di Undvik, dia belum terlihat lagi.
+   1062333|00000000||Yang bukan berarti dia tidak akan pernah kembali.
+   1062335|00000000||Sulit dipercaya, namun Geralt berakar di tempat yang jauh – di Kovir.
+   1062337|00000000||Dia dan Triss menetap, rumah mereka hangat dan berbau kue yang baru dipanggang. Para tamu selalu disambut, tidak peduli hari atau jam berapa pun.
+   1062339|00000000||Sang Witcher kadang kala mengambil pekerjaan, lebih karena kebiasaan daripada kebutuhan. Karena Triss mendapatkan kekayaan yang sesungguhnya sebagai penasihat penyihir untuk raja Kovir.
+   1062341|00000000||"Lalu, bagaimana dengan Geralt?" mungkin kau bertanya. Ya begitulah…
+   1062343|00000000||Ia melanjutkan hidup seperti sebelumnya, hidup pas-pasan, pekerjaan ke pekerjaan, berpindah-pindah, selalu tanpa koin.
+   1062345|00000000||Kami akan bertemu dari waktu ke waktu sambil menikmati minuman keras untuk membicarakan masa lalu dan berspekulasi tentang apa yang mungkin, akan, atau seharusnya terjadi…
+   1062347|00000000||Sementara para raja memindahkan perbatasan dan populasi, Geralt dan Yennefer menjalani kehidupan yang tenang dan damai jauh dari segala hal yang bersifat politis.
+   1062349|00000000||Mereka sarapan enak lewat tengah hari, lebih sering di ranjang, dan menghabiskan hari-hari dengan berjalan-jalan santai dan percakapan panjang.
+   1062351|00000000||Membosankan, katamu? Mungkin. Tetapi keduanya menginginkan ini lebih dari apa pun.
+   1052050|00000000||Witcher hebat! Di sini! Banyak pedang untuk dicoba, jika itu kehendakmu…?!
+   1061302|00000000||Cepat, putar roda itu sekarang!
+   1061741|00000000||Atau akankah kau tetap di sini untuk menyambut pasukan Radovid?!
+    574752|00000000||Selanjutnya!
+    574757|00000000||Adakah orang lain yang akan maju?
+   1062041|00000000||Itu saja untuk hari ini! Bubar!
+    574758|00000000||Kau! Ya, kau.
+    572807|00000000||Pria itu akan mengikuti.
+    572810|00000000||Yang Mulia Kaisar menanti.
+    595913|6b1268cb||Petani
+    583129|00000000||Hei! Tangkap dia!
+    583128|00000000||Beginilah akhir dari semua pengkhianat. Kita akan membakar habis bibit pemberontakan sampai ke akarnya.
+    584088|00000000||Kamu bisa menonton, dari kejauhan.
+    171353|39b3095b||Prajurit Redania
+    577981|00000000||Trik lama para Witcher untuk menghadapi musim dingin yang berat. Tidak terlalu halus, tapi...
+    577983|00000000||Efektif.
+    577985|00000000||Mhm. Ingat, jangan pernah lakukan ini.
+    577987|00000000||Lantas, kenapa kau tunjukkan padaku?
+    577989|00000000||Untuk berjaga-jaga. Tidak ada yang tahu apa yang mungkin terjadi di Jalan, apa yang bisa menyelamatkan nyawa Anda.
+    578288|00000000||Ya, tentu saja.
+    578689|00000000||Ya, memang.
+    578692|00000000||Kau bisa ikut denganku.
+    578694|00000000||Tidak, Ciri. Itu bukan aku, kau tahu itu.
+    578696|00000000||Aku tahu, tapi… kupikir--
+    578698|00000000||Kau telah membuat keputusanmu. Dan aku telah membuat keputusanku sejak lama.
+    578700|00000000||Perang sudah berakhir. Aku akan punya banyak pekerjaan mengejar monster di desa-desa terpencil.
+    578703|00000000||Kapan Anda pergi?
+    578709|00000000||Okay.
+    578764|00000000||Tidakkah kau ingin memberi Yennefer waktu untuk berkemas?
+    578711|00000000||Tidakkah kau setidaknya memberi Triss waktu untuk berkemas?
+    578714|00000000||Jadi ini adalah…
+    578338|00000000||Tentu saja tidak.
+    578347|00000000||Aku tidak tahu kapan kita akan bertemu lagi.
+    578349|00000000||Kau tahu di mana bisa menemukanku.
+    578353|00000000||Kau tidak mungkin berdiam diri di Kaer Morhen sepanjang waktu.
+    578355|00000000||Tidak ada bedanya. Kau akan menemukanku.
+    578375|00000000||Benar.
+    578361|00000000||Ingat apa yang sudah kuajarkan padamu. Tidak ada yang tahu - mungkin berguna juga di sana…
+    578286|00000000||Tentu saja tidak.
+    578248|00000000||Apakah ini yang kau inginkan?
+    578258|00000000||Oke.
+    578261|00000000||Kau tidak akan mencoba menghentikanku? Membawaku ke dalam Blue Mountains secara paksa?
+    578775|00000000||Aku menjelajahi separuh dunia untuk menemukanmu, tetapi aku tidak pernah berniat untuk memaksakan apa pun padamu.
+    578283|00000000||Aku tahu.
+    578781|00000000||Kau akan baik-baik saja, kau seorang Witcher.
+    578285|00000000||Kita tak perlu mengucapkan selamat tinggal.
+    578219|00000000||Apakah ini yang kau inginkan?
+    578750|00000000||Jika maksudmu menyiratkan Yennefer ada hubungannya dengan ini, maka jawabannya tidak.
+    578754|00000000||Hebat. Apa dia bahkan tahu?
+    578756|00000000||Tidak. Dan aku lebih memilih dia tidak terlibat kali ini.
+    578761|00000000||Biar kamu saja yang memberitahunya.
+    578752|00000000||Jika kau bertanya apakah Emhyr mengancam akan mengirim Divisi Alba setelahmu jika aku tidak setuju, maka jawabannya tidak.
+    578767|00000000||Suratnya pasti meyakinkan.
+    578769|00000000||Dulu.
+    578748|00000000||Kau membuat pilihan ini sendiri?
+    578739|00000000||Kau membuat pilihan ini sendiri?
+    578223|00000000||Seharusnya kau beritahu aku.
+    578221|00000000||Kau bisa saja memberitahuku, memperingatkanku.
+    578222|00000000||Aku ingin, tapi… aku tidak tahu caranya. Aku sudah bahagia di sini. Aku takut aku akan merusaknya. Aku ingin memanfaatkan setiap menit.
+    578777|00000000||Jadi, kembali ke sarang - ini semua tentang ini.
+    578779|00000000||Aku tidak memaksa, tidak ingin memaksamu untuk bercerita. Kupikir kita punya waktu. Jauh lebih banyak waktu.
+    578706|00000000||Mereka datang untukku, Geralt. Aku akan pergi ke Nilfgaard. Kepada Emhyr.
+    578728|00000000||Aku tahu kau tidak mengharapkan ini, tapi…
+    578730|00000000||Di Vizima, ayahku dan aku berbicara… lama sekali. Lebih tepatnya berdebat, lalu berpisah. Kemudian seorang utusan datang, dengan sebuah surat. Aku tidak mengatakan apa pun pada awalnya karena aku tidak yakin, dan kemudian…
+    578738|00000000||Aku sadar aku harus berhenti melarikan diri. Sadar bahwa jika aku ingin mengubah apa pun, aku tidak bisa melakukannya dengan berburu monster di sekitar desa-desa terlupakan. Aku harus melakukannya dari sana. Dari Nilfgaard.
+    578687|00000000||Hampir saja lupa kalau hari ini.
+    574832|00000000||Mariella! Maukah kau menungguku?
+    574833|00000000||Ah, akan kulakukan.
+    574827|00000000||Kau besar mulut.
+    574828|00000000||Aku akan kembali untukmu, aku janji!
+    574830|00000000||Ya, andai saja kau melakukan setengah dari apa yang kau janjikan!
+    582400|00000000||Aku akan kembali dan membawamu ke Nilfgaard.
+    582402|00000000||Kau seharusnya tetap di sini!
+    175619|ea15b01b||Pemilik Penginapan
+    552440|00000000||Sedang berburu, sang Witcher? Kupikir kau sudah membersihkan area ini terakhir kali kau lewat.
+    552441|00000000||Rabbit berburu kali ini.
+    552971|00000000||Aah, jadi itu dia.
+    552972|00000000||Mungkin kau mau mampir, mengunjungi kami senja ini? Verka sedang membuat pai.
+    552979|00000000||Hm, tidak tahu apakah…
+    552984|00000000||Terserah Anda. Anda selalu diterima.
+    586286|00000000||Apa kau lihat mereka? Mereka datang ke perjamuan! Akan kuberi mereka makan rasa sakitmu!
+    586287|00000000||Sebaiknya mereka kembali ke tempat asalnya jika nyawa mereka berharga. Aku datang untuk kalian.
+    586288|00000000||Mereka tahu kau takkan mengampuni mereka… Kau seorang Witcher, seorang pembunuh. Kau memburu dan membunuh.
+    586289|00000000||Tidak tahan lagi.
+    586290|00000000||Lakukan sesukamu - kau masih bisa pergi. Tak seorang pun yang tinggal akan keluar dari sini hidup-hidup.
+    586291|00000000||Bunuh dia!
+    579064|00000000||Aku merasakan sakitmu. Aku melihat ketakutanmu…
+    579065|00000000||Lihat sekelilingmu! Rasakan kebencian mereka? Kau membantai saudara mereka demi beberapa koin. Mereka ingin melihatmu menderita, sementara kau telah kehilangan cakarmu, wahai serigala.
+    579066|00000000||Ramalan tidak berbohong… Kamu tidak bisa selamat dari perjuangan ini.
+    579067|00000000||Zireael sudah mati. Tak lebih dari mayat kecil membeku di padang belantara yang dingin.
+    579068|00000000||Dan kau takut… Kau merasakan ketakutan.
+    579069|00000000||Kau berdusta. Aku tidak merasakan apa pun lagi.
+    578824|00000000||Bersabar, saudara-saudara. Aku bisa merasakannya, dia datang. Kalian akan mendapatkan jiwanya…
+    578936|00000000||Rasa sakitnya, penderitaannya yang sedingin es akan menjadi milikmu. Dan kau akan berpesta pora dengannya.
+    578937|00000000||Segera, saudara-saudara, segera.
+    578958|00000000||Keluar kau!
+    576137|00000000||Pastikan untuk membawa semua sampahmu. Jangan tinggalkan apa pun, bahkan satu pun kain penuh kutu, mengerti?
+    576139|00000000||Tsk. Kita tetap harus mengapur dindingnya.
+    576147|00000000||Anjing-anjing Kekaisaran Nilfgaard.
+    581876|00000000||Ini Temeria, mengerti?
+    581878|00000000||Kita lihat saja nanti.
+    582555|00000000||Mahakam madu ganda. Kira-kira dari mana mereka mencurinya.
+    582569|00000000||Cukup banyak sup untuk memberi makan seluruh pasukan.
+    582586|00000000||Entah mereka akan tertangkap atau tidak.
+    582538|00000000||Butuh keberanian untuk berkemah sedekat ini dengan jalan.
+    582556|00000000||Cawan Suci tidak ada di sini.
+    582557|00000000||Hm, sepertinya mereka berinvestasi pada aset bergerak sekarang.
+    581194|00000000||Mata iblis! Dia bersama sang penyihir - tangkap dia!
+    581170|00000000||Jangan biarkan penyihir menjalani hidupnya yang tidak suci, bakarlah semua kotoran dengan api yang paling suci…
+    581188|00000000||Diam, dasar penyihir!
+   1068563|00000000||Ayo!
+    578847|00000000||Jangan paksa aku membunuhmu.
+    578850|00000000||Tenang. Kita tidak perlu berkelahi.
+    578851|00000000||Pergi saja. Dan Nyonya Rawa - jangan ganggu dia…
+    578836|00000000||Baiklah, saya tidak tertarik.
+    578841|00000000||Cukup benar.
+    578842|00000000||Enyah sana! Kau merusak kesenangan kami.
+    578843|00000000||[Pukul dia.]
+    578854|00000000||Aku pergi.
+   1065296|00000000||Sampai jumpa. Ada urusan yang harus kulakukan.
+    578845|00000000||Aku pergi.
+    578844|00000000||Lepaskan serigala itu.
+    578863|00000000||Lepaskan si serigala betina.
+    578864|00000000||Dia belum melemah.
+    578865|00000000||Dia mengamuk, tahu dia sudah seperti mayat hidup tetapi belum bisa menerimanya.
+    578866|00000000||Pergi dari sini.
+    578867|00000000||Apa? Kau bodoh? Binatang buas membunuh ternak kami, dan ia akan terus berburu - binatang terkutuk! Ia musuh para petani! Ini dia, atau kami!
+    578868|00000000||Sependapat.
+    578853|00000000||Lepaskan serigala itu.
+    578852|00000000||[Pukul dia.]
+    578835|00000000||Lepaskan serigala itu.
+    578848|00000000||Uhh…
+    578849|00000000||Akan kami kuliti kau hidup-hidup, dasar celaka!
+    578846|00000000||[Pukul dia.]
+    578837|00000000||Di mana Crone?
+    578838|00000000||Enyahlah, orang sepertimu tidak diterima di sini. Tinggalkan tanah kami.
+    578839|00000000||Belum sekarang. Sebentar lagi. Pertama si Nenek Sihir.
+    578840|00000000||Kau sendirian. Kami sepuluh, kami punya anjing pemburu. Ingin berakhir seperti serigala betina itu?
+    578834|00000000||Di mana Penyihir itu?
+    578829|00000000||Apa yang kau lakukan di sini?
+    578830|00000000||Seekor serigala betina telah berburu beberapa hari terakhir. Membunuh seekor sapi, melukai seorang pria. Jadi kami memasang beberapa jebakan.
+    578831|00000000||Binatang bodoh itu berjalan lurus ke dalamnya, heheheh. Begitu dia lelah, kita akan melepaskan anjing-anjing pada dia, kita akan mengadakan umpan serigala.
+    578832|00000000||Apa yang terjadi pada telingamu?
+    578833|00000000||Kenapa itu penting? Bukan urusanmu.
+    584284|00000000||Bersujudlah di hadapan tuanmu yang baru…
+    584286|00000000||...dan pelindung.
+    584253|00000000||Bangswan Dagborg menganggap tanah ini untuk memerintah dengan anggun dan adil.
+    584254|00000000||Semua utang, beban, dan tanggungan yang terutang kepada pihak lain dengan ini dibebaskan.
+    574281|00000000||Perang telah menyebabkan kerusakan yang harus diperbaiki. Pajak mulai sekarang akan digandakan.
+    574282|00000000||Semua yang melakukan pembayaran ke kas negara akan menerima catatan untuk jumlah yang setara.
+    574278|00000000||Para penyihir, tabib palsu, pedagang jimat, dan ras bukan manusia yang kotor dengan ini dinyatakan sebagai buronan.
+    574279|00000000||Siapa pun yang menyediakan tempat berlindung kepada, atau membantu, orang seperti mereka akan diadili dan dieksekusi sesuai kehendak Tribunal Suci Api Abadi.
+    584266|00000000||Apa artinya itu?
+    584268|00000000||Itu berarti kamu harus membayar pajak kepada bangsawan Lord Dagborg sekarang.
+   1058998|00000000||Perubahan akan datang.
+   1059080|00000000||Butuh bantuan? Dengan gerobaknya?
+   1059082|00000000||Kita pasti bisa, kawan.
+   1059084|00000000||Kami berterima kasih atas perhatian Anda.
+   1059086|00000000||Aye, karena kau tidak terlihat seperti pembuat roda sama sekali.
+   1059088|00000000||Butuh bantuan dengan kereta kudamu?
+   1059090|00000000||Kurasa kita akan baik-baik saja, heheh.
+   1059092|00000000||Hah, ya, tentu saja, kami pasti bisa.
+   1059094|00000000||Benar, tong-tongnya memang penuh, tapi kita akan segera menuangkan isinya sedikit dari masing-masing.
+   1059102|00000000||Benar, tak bisa dipungkiri.
+   1059104|00000000||Nilfgaard melarikan diri, tetapi di sini sepertinya tidak ada yang bisa menggerakkan mereka.
+   1059112|00000000||Mereka meninggalkan anggur mereka juga. Sungguh murah hati.
+   1059096|00000000||Kami sudah terbiasa.
+   1059098|00000000||Setelah para Hitam pergi, para pemburu penyihir akan datang. Namun kehidupan akan terus berjalan. Kita harus memanfaatkan hari ini.
+   1059100|00000000||Benar sekali! Jadi mari kita mulai bekerja sebelum malam menyergap kita!
+   1059116|00000000||Aku harus pergi. Selamat tinggal.
+   1059122|00000000||Sudah waktunya aku pergi. Semoga berhasil.
+    584839|00000000||Terima kasih.
+   1059013|00000000||Ke mana kau pergi? Penginapan terdekat, kelihatannya.
+   1059114|00000000||Ya. Aku seharusnya bertemu seseorang dulu - di bekas perkemahan para Nilfgaardian. Hati-hati.
+   1059118|00000000||Yakin tidak butuh bantuan?
+   1059120|00000000||Kurasa kita bisa mengatasinya.
+   1059115|00000000||Yakin kau tidak butuh bantuan?
+   1059107|00000000||Itulah kebenarannya.
+   1059109|00000000||Orang-orang Nilfgaard telah kabur, orang-orang Redania baru saja tiba, dan para bandit merasakan kehampaan, praktis merasa mereka memiliki kebebasan penuh.
+   1059111|00000000||Nyaris lolos, lalu merusak roda kereta dan melihat kuda-kuda kami lari ke hutan.
+   1059072|00000000||Perlu bantuan dengan kereta Anda?
+   1059074|00000000||Err… tidak.
+   1059076|00000000||Ini bukan sepenuhnya milik kita, lebih tepatnya kendaraan hasil rampasan. Jarahan, bisa dibilang.
+   1059078|00000000||Pasti ditinggalkan orang-orang karena terburu-buru - entah ke mana. Sayang kalau sampai jatuh ke tangan kelompok Merah, lalu dijarah.
+    573535|00000000||Report.
+    573530|00000000||Kapten!
+    573536|00000000||Delegasi Novigrad setengah hari perjalanan dari sini.
+    573537|00000000||Mereka benar-benar terburu-buru…
+    577531|00000000||Kembali ke pos Anda.
+    577533|00000000||Baik, Tuan.
+    573538|00000000||Skuadron Cate Keempat… Divisi Frundsberg secara keseluruhan… Para desertir…
+    573539|00000000||Apakah Jenderal Voorhis tahu?
+    577540|00000000||Dia sedang mengikuti briefing, mereka tidak mengizinkan siapa pun masuk…
+    577542|00000000||Omong kosong. Masuk ke sana dan segera lapor padanya.
+    581879|00000000||Hatchiiih!
+    581883|00000000||Brengsek! S-si Witcher!
+    574700|00000000||Si Hitam mungkin berpikir mereka akan tinggal di sini selamanya, he, he.
+    584444|00000000||Orang Nilfgaard, orang Redania… Sama saja tai.
+    574684|00000000||Dan kita berpikir orang-orang kekaisaran itu jahat…
+   1061437|00000000||Kalau bukan karena kita, orang-orang Hitam itu pasti sudah duduk diam di sini - sampai Yule atau lebih lama!
+   1061439|00000000||Heeheeheehee! Kau pahlawan - dan milikku seorang! Beruntungnya aku!
+   1061711|00000000||Silakan tertawa jika mau, tapi kalau saja Gordek-mu tidak kembali dan mengusir para Nilfgaardian itu…
+   1061713|00000000||Hahahaha!
+   1061715|00000000||… bisa saja Cahir atau Johann yang akan merebut kesucianmu!
+   1061717|00000000||Tapi kau, kau menungguku, Manny kecilku, bukan?
+   1061719|00000000||Benar. Aku melakukannya! Aku melakukannya! Hahahaha!
+   1061721|00000000||Hahahahaaa!
+    577594|00000000||Kita bawakan Dandelion ikan bertengger gemuk yang lezat, dan dia mungkin akan melupakan semur kelinci itu.
+    577595|00000000||Baik.
+   1068729|00000000||Sayang dia tidak ikut.
+   1068731|00000000||Dia perlu sedikit usaha.
+   1068733|00000000||Baik.
+    578152|00000000||Es seharusnya tidak terlalu tebal di sini.
+    578154|00000000||Baik.
+    578150|00000000||Sebenarnya bagaimana kau berencana menangkap apa pun?
+    578157|00000000||Heh, lihat saja nanti.

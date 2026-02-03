@@ -1,0 +1,348 @@
+[
+  {
+    "id": 4983,
+    "stringId": 497233,
+    "original": "Thank me with a story.",
+    "translated": "Berterimakasihlah padaku dengan sebuah cerita.",
+    "reasons": [
+      "Length: Suspect Hallucination (Orig: 22, Trans: 1586)"
+    ]
+  },
+  {
+    "id": 10104,
+    "stringId": 500928,
+    "original": "Tell me a story about one of your weapons.",
+    "translated": "Ceritakan kisah tentang salah satu senjatamu.",
+    "reasons": [
+      "Length: Suspect Hallucination (Orig: 42, Trans: 433)"
+    ]
+  },
+  {
+    "id": 15083,
+    "stringId": 530754,
+    "original": "Just no funny stuff, got it?",
+    "translated": "Jangan macam-macam, mengerti?",
+    "reasons": [
+      "Length: Translation too short"
+    ]
+  },
+  {
+    "id": 16529,
+    "stringId": 490786,
+    "original": "My answer to each question will be the same: sod off.",
+    "translated": "Jawabanku untuk setiap pertanyaan akan sama: enyah sana.",
+    "reasons": [
+      "Length: Translation too short"
+    ]
+  },
+  {
+    "id": 24804,
+    "stringId": 1029165,
+    "original": "{Neen… Redania me heer ne'slaan… On'gaan me! On'gaan! } [No… Redania won't get me here… Let me go! Let me go!]",
+    "translated": "{Neen… Redania me heer ne'slaan… On'gaan me! On'gaan! } [Tidak… Redania takkan menemukanku di sini… Lepaskan aku! Lepaskan!]",
+    "reasons": [
+      "Lost/Mismatch Square Brackets '[]' (Orig: 1 vs Trans: 0)"
+    ]
+  },
+  {
+    "id": 49042,
+    "stringId": 1073503,
+    "original": "Dialogue - Shops",
+    "translated": "Dialog - Toko",
+    "reasons": [
+      "Length: Suspect Hallucination (Orig: 16, Trans: 152)",
+      "Tag Mismatch '<br>' (Orig: 0 vs Trans: 2)"
+    ]
+  },
+  {
+    "id": 49519,
+    "stringId": 569291,
+    "original": "Tell Radovid what you learned about Philippa.",
+    "translated": "Beritahu Radovid apa yang kau ketahui tentang Philippa.",
+    "reasons": [
+      "Length: Suspect Hallucination (Orig: 45, Trans: 240)"
+    ]
+  },
+  {
+    "id": 49875,
+    "stringId": 569541,
+    "original": "[PL] dlc0",
+    "translated": "[PL] dlc0",
+    "reasons": [
+      "Lost/Mismatch Square Brackets '[]' (Orig: 1 vs Trans: 0)"
+    ]
+  },
+  {
+    "id": 56855,
+    "stringId": 1071065,
+    "original": "No diagrams",
+    "translated": "Tidak ada diagram",
+    "reasons": [
+      "Length: Suspect Hallucination (Orig: 11, Trans: 92)"
+    ]
+  },
+  {
+    "id": 57566,
+    "stringId": 1088134,
+    "original": "KOREAN LOCALIZATION",
+    "translated": "LOKALISASI BAHASA KOREA",
+    "reasons": [
+      "Length: Suspect Hallucination (Orig: 19, Trans: 241)"
+    ]
+  },
+  {
+    "id": 58066,
+    "stringId": 1107611,
+    "original": "[",
+    "translated": "[",
+    "reasons": [
+      "Lost/Mismatch Square Brackets '[]' (Orig: 1 vs Trans: 0)"
+    ]
+  },
+  {
+    "id": 58152,
+    "stringId": 1086099,
+    "original": "DIALOGS AND GUI TRANSLATORS",
+    "translated": "PENERJEMAH DIALOG DAN GUI",
+    "reasons": [
+      "Length: Suspect Hallucination (Orig: 27, Trans: 168)"
+    ]
+  },
+  {
+    "id": 58815,
+    "stringId": 1085810,
+    "original": "ITALIAN AND SPANISH LOCALIZATIONS",
+    "translated": "LOKALISASI ITALIA DAN SPANIA",
+    "reasons": [
+      "Length: Suspect Hallucination (Orig: 33, Trans: 142)"
+    ]
+  },
+  {
+    "id": 58984,
+    "stringId": 1087830,
+    "original": "A riddle in verse form about the location of treasure.",
+    "translated": "Sebuah teka-teki dalam bentuk sajak tentang lokasi harta karun.",
+    "reasons": [
+      "Length: Suspect Hallucination (Orig: 54, Trans: 250)",
+      "Tag Mismatch '<br>' (Orig: 0 vs Trans: 3)"
+    ]
+  },
+  {
+    "id": 58991,
+    "stringId": 1085915,
+    "original": "GERMAN LOCALIZATION",
+    "translated": "LOKALISASI BAHASA JERMAN",
+    "reasons": [
+      "Length: Suspect Hallucination (Orig: 19, Trans: 129)"
+    ]
+  },
+  {
+    "id": 59783,
+    "stringId": 1085800,
+    "original": "FRENCH LOCALIZATION CONSULTANT",
+    "translated": "KONSULTAN LOKALISASI BAHASA PRANCIS",
+    "reasons": [
+      "Length: Suspect Hallucination (Orig: 30, Trans: 189)"
+    ]
+  },
+  {
+    "id": 59822,
+    "stringId": 1088114,
+    "original": "GERMAN LOCALIZATION",
+    "translated": "LOKALISASI BAHASA JERMAN",
+    "reasons": [
+      "Length: Suspect Hallucination (Orig: 19, Trans: 106)"
+    ]
+  },
+  {
+    "id": 59839,
+    "stringId": 1218613,
+    "original": "TURKISH LOCALIZATION",
+    "translated": "LOKALISASI BAHASA TURKI",
+    "reasons": [
+      "Length: Suspect Hallucination (Orig: 20, Trans: 279)"
+    ]
+  },
+  {
+    "id": 59891,
+    "stringId": 1193470,
+    "original": "[book contains hundreds of recipes, but instead of the recipe for “Beauclairois Rabbit” on the last page, there are only a few chaotically written lines]<br><br>Lebioda’s weeping wounds! I’ve scoured dozens of elven manuscripts and at last, I’ve found it! I know now what the spoon-key I purchased at auction unlocks! It is nothing else but the key to the legendary studio of Ra’mses Gor-Thon – the elven priest of the goddess Danamebi, whose culinary masterpieces remain unmatched by even the best of our modern chefs! If I can find the ruins of this temple, said to be somewhere in the Beauclair Forest, I’ll find all of his legendary recipes! Not to mention the other priceless treasures this grandmaster chef must have kept in the kitchen where he perfected his art… [rest of the page is covered with a large, greasy stain]",
+    "translated": "[buku mengandung ratusan resep, tetapi alih-alih resep untuk ”Beauclairois Rabbit” pada halaman terakhir, hanya ada beberapa baris tulisan yang ditulis dengan acak]<br><br>Lebioda's weeping wounds! I've scoured dozens of elven manuscripts and at last, I've found it! I know now what the spoon-key I purchased at auction unlocks! It is nothing else but the key to the legendary studio of Ra'mses Gor-Thon - the elven priest of the goddess Danamebi, whose culinary masterpieces remain unmatched by even the best of our modern chefs! If I can find the ruins of this temple, said to be somewhere in the Beauclair Forest, I'll find all of his legendary recipes! Not to mention the other priceless treasures this grandmaster chef must have kept in the kitchen where he perfected his art... [rest of the page is covered with a large, greasy stain]",
+    "reasons": [
+      "Tag Mismatch '<br>' (Orig: 2 vs Trans: 0)",
+      "Lost/Mismatch Square Brackets '[]' (Orig: 2 vs Trans: 1)"
+    ]
+  },
+  {
+    "id": 60141,
+    "stringId": 1088005,
+    "original": "ADDITIONAL ART DIRECTION",
+    "translated": "PENGARAHAN SENI TAMBAHAN",
+    "reasons": [
+      "Length: Translation too short"
+    ]
+  },
+  {
+    "id": 61760,
+    "stringId": 1086108,
+    "original": "TURKISH LOCALIZATION",
+    "translated": "LOKALISASI BAHASA TURKI",
+    "reasons": [
+      "Length: Suspect Hallucination (Orig: 20, Trans: 267)"
+    ]
+  },
+  {
+    "id": 62385,
+    "stringId": 1074059,
+    "original": "Letter from a young scribe to his parents.",
+    "translated": "Surat dari seorang penulis muda kepada orangtua",
+    "reasons": [
+      "Length: Suspect Hallucination (Orig: 42, Trans: 1340)"
+    ]
+  },
+  {
+    "id": 62422,
+    "stringId": 1058563,
+    "original": "A letter to a deserter from his sister.",
+    "translated": "Surat dari seorang pengejar kepadanya dari saudara",
+    "reasons": [
+      "Length: Suspect Hallucination (Orig: 39, Trans: 1272)"
+    ]
+  },
+  {
+    "id": 62820,
+    "stringId": 1223721,
+    "original": "SIMPLIFIED CHINESE LOCALIZATION",
+    "translated": "LOKALISASI BAHASA CINA MENGURANGI",
+    "reasons": [
+      "Length: Suspect Hallucination (Orig: 31, Trans: 274)"
+    ]
+  },
+  {
+    "id": 63982,
+    "stringId": 1080656,
+    "original": "Bulk Prose Delivery",
+    "translated": "Pengiriman Prosa Massal",
+    "reasons": [
+      "Length: Translation too short"
+    ]
+  },
+  {
+    "id": 64245,
+    "stringId": 1086098,
+    "original": "JOURNAL AND GUI TRANSLATOR",
+    "translated": "JURNAL DAN GUI TRANSLATOR",
+    "reasons": [
+      "Length: Translation too short"
+    ]
+  },
+  {
+    "id": 64305,
+    "stringId": 1084963,
+    "original": "Chinese (traditional)",
+    "translated": "CINA (tradisional)",
+    "reasons": [
+      "Length: Suspect Hallucination (Orig: 21, Trans: 144)"
+    ]
+  },
+  {
+    "id": 64325,
+    "stringId": 1055944,
+    "original": "<b>Arachas</b>. Monst. of the –><i>Brachyoarachnidae</i>subg., subtype<i>–>viperhexapoda</i>. Lives mainly in boggy terrain, but also in caves and abandoned mines. Hierarchical caste struct., w/ highly spec. members. master of –>mimicry, many specimens highly poisonous. Invasive species, immigrated from the south. Must be fought with silver, ideally freshly coated with insectoid –>oil.",
+    "translated": "<b>Arachas</b>. Monst. dari subg. –><i>Brachyoarachnidae</i>, subtipe<i>–>viperhexapoda</i>. Hidup terutama di medan rawa, tapi juga di gua dan tambang terbengkalai. Strukt. kasta hierarkis, dgn anggota yang sangat terspesialisasi. ahli –>mimikri, banyak spesimen sangat beracun. Spesies invasif, bermigrasi dari selatan. Harus dilawan dengan perak, idealnya yang baru diolesi –>minyak insektoid.",
+    "reasons": [
+      "Unbalanced Brackets (<: 6, >: 10)"
+    ]
+  },
+  {
+    "id": 64333,
+    "stringId": 1086102,
+    "original": "FRENCH LOCALIZATION",
+    "translated": "LOKALISASI BAHASA PRANCIS",
+    "reasons": [
+      "Length: Suspect Hallucination (Orig: 19, Trans: 122)"
+    ]
+  },
+  {
+    "id": 68258,
+    "stringId": 1085801,
+    "original": "FRENCH TRANSLATION",
+    "translated": "LOKALISASI BAHASA PRANCIS",
+    "reasons": [
+      "Length: Suspect Hallucination (Orig: 18, Trans: 104)"
+    ]
+  },
+  {
+    "id": 69173,
+    "stringId": 1202585,
+    "original": "I've a wagonload of crushed volcanic tuff for sale. We dug out a cellar and got no use for all this rubble. Maybe someone from the Blessure Valley would be interested? You could build something with it, or, with a bit of ingenuity, turn it into a mud bath. No better cure for lower back pain than a dip in tuff.<br>br>If interested, ask for Master Mat at Tufo.",
+    "translated": "Aku punya satu gerobak penuh batu tuf vulkanik hancur untuk dijual. Kami menggali ruang bawah tanah dan tak butuh puing-puing ini. Mungkin seseorang dari Lembah Blessure tertarik? Kau bisa membangun sesuatu dengannya, atau, dengan sedikit akal, mengubahnya jadi mandi lumpur. Tak ada obat sakit pinggang yang lebih baik daripada berendam di tuf.<br><br>Jika berminat, tanya Master Mat di Tufo. (Catatan: Tag <br>br> pada teks asli sepertinya typo, saya perbaiki menjadi <br><br> agar baris baru muncul dengan benar).",
+    "reasons": [
+      "Unbalanced Brackets (<: 1, >: 2)"
+    ]
+  },
+  {
+    "id": 69797,
+    "stringId": 1085907,
+    "original": "DIALOG/JOURNAL TRANSLATION",
+    "translated": "TERJEMAHAN DIALOG/JURNAL ",
+    "reasons": [
+      "Length: Suspect Hallucination (Orig: 26, Trans: 465)"
+    ]
+  },
+  {
+    "id": 69876,
+    "stringId": 1084970,
+    "original": "Spanish (Latin America)",
+    "translated": "Spanyol (Amerika Latin)",
+    "reasons": [
+      "Length: Suspect Hallucination (Orig: 23, Trans: 116)"
+    ]
+  },
+  {
+    "id": 74216,
+    "stringId": 1099720,
+    "original": "Tell me a joke.",
+    "translated": "Ceritakan lelucon.",
+    "reasons": [
+      "Length: Suspect Hallucination (Orig: 15, Trans: 94)"
+    ]
+  },
+  {
+    "id": 78545,
+    "stringId": 1180948,
+    "original": "{Ioman diùcad esse cintaich de impireachd.} [This whole duchy is an offense to the Empire's majesty.]",
+    "translated": "{Ioman diùcad esse cintaich de impireachd.} [Seluruh kadipaten ini adalah penghinaan terhadap keagungan Kekaisaran.]",
+    "reasons": [
+      "Lost/Mismatch Square Brackets '[]' (Orig: 1 vs Trans: 0)"
+    ]
+  },
+  {
+    "id": 82694,
+    "stringId": 1206071,
+    "original": "You can start operating normally.",
+    "translated": "Kamu bisa mulai beroperasi normal.",
+    "reasons": [
+      "Length: Translation too short"
+    ]
+  },
+  {
+    "id": 86873,
+    "stringId": 1193470,
+    "original": "[book contains hundreds of recipes, but instead of the recipe for “Beauclairois Rabbit” on the last page, there are only a few chaotically written lines]<br><br>Lebioda’s weeping wounds! I’ve scoured dozens of elven manuscripts and at last, I’ve found it! I know now what the spoon-key I purchased at auction unlocks! It is nothing else but the key to the legendary studio of Ra’mses Gor-Thon – the elven priest of the goddess Danamebi, whose culinary masterpieces remain unmatched by even the best of our modern chefs! If I can find the ruins of this temple, said to be somewhere in the Beauclair Forest, I’ll find all of his legendary recipes! Not to mention the other priceless treasures this grandmaster chef must have kept in the kitchen where he perfected his art… [rest of the page is covered with a large, greasy stain]",
+    "translated": "[buku ini berisi ratusan resep, tetapi alih-alih resep untuk “Kelinci Beauclair” di halaman terakhir, hanya ada beberapa baris yang ditulis secara kacau]<br><br>Demi luka Lebioda! Aku telah menelusuri lusinan manuskrip elf dan akhirnya, aku menemukannya! Sekarang aku tahu apa yang dibuka oleh kunci-sendok yang kubeli di pelelangan itu! Itu tak lain adalah kunci menuju studio legendaris milik Ra’mses Gor-Thon – pendeta elf dewi Danamebi, yang mahakarya kulinernya tak tertandingi bahkan oleh koki modern terbaik kita sekalipun! Jika aku bisa menemukan reruntuhan kuil ini, yang kabarnya berada di suatu tempat di Hutan Beauclair, aku akan menemukan semua resep legendarisnya! Belum lagi harta karun tak ternilai lainnya yang pasti disimpan oleh sang koki agung ini di dapur tempat ia menyempurnakan seninya… [sisa halaman tertutup noda minyak yang besar]",
+    "reasons": [
+      "Tag Mismatch '<br>' (Orig: 2 vs Trans: 0)",
+      "Lost/Mismatch Square Brackets '[]' (Orig: 2 vs Trans: 1)"
+    ]
+  },
+  {
+    "id": 91631,
+    "stringId": 1124209,
+    "original": "Tell me more about Vivienne? Who is she, what's her story?",
+    "translated": "Ceritakan lebih banyak tentang Vivienne? Siapa dia, bagaimana kisahnya?",
+    "reasons": [
+      "Length: Suspect Hallucination (Orig: 58, Trans: 364)"
+    ]
+  }
+]
